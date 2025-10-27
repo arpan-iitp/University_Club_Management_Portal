@@ -1,0 +1,13 @@
+{
+  "name": "bun-add-express-bcrypt-jsonwebtoken-dotenv",
+  "module": "bun add -d prisma @prisma/client",
+  "type": "module",
+  "devDependencies": {
+    "@prisma/client": "^6.18.0",
+    "@types/bun": "latest",
+    "prisma": "^6.18.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
